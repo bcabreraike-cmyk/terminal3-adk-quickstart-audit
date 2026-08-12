@@ -1,0 +1,13 @@
+{
+  "name": "terminal3-adk-bounty-report",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "quickstart": "tsx quickstart.ts",
+    "test": "tsx quickstart.ts"
+  },
+  "dependencies": {
+    "@terminal3/t3n-sdk": "^4.35.1",
+    "tsx": "^4.23.12"
+  }
+}
