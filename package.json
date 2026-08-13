@@ -3,8 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "quickstart": "tsx quickstart.ts",
-    "test": "tsx quickstart.ts"
+    "check": "node --check quickstart.mjs",
+    "quickstart": "node quickstart.mjs",
+    "test": "npm run check"
   },
   "dependencies": {
     "@terminal3/t3n-sdk": "^4.35.1",
